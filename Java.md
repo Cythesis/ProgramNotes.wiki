@@ -1,9 +1,14 @@
+# Constructors
+
+
 # Inheritance
 In Java, inheritance is achieved by using the `extends` keyword in the child class declaration, and the name of the chosen parent class. Java only allows **one parent**.
 
 The child class then has all the data and methods of the parent class (however may not be able to access them if they're marked private, but they're still there).
 
 In Java the parent class is called the superclass, and the child is called the subclass.
+
+The superclass data and method can be accessed by referencing the `super` keyword.
 
 ## Extend Keyword
 The inheritance extends relationship is meant to model an "is-a" relationship: a triangle is a polygon.
