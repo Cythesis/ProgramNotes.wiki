@@ -22,6 +22,62 @@ The immediate superclass can be accessed with the super keyword
 
 Constructors from the immediate superclass can be called by super(...) in a similar fashion to using this(...) to call other constructors in the same class.
 
+For multiple level hierarchy with same methods and/or data members:
+* The lowest level method will be run.
+* The highest level variable will be used.
+
+## Abstract Classes
+Java also allows us to declare classes to be partially complete, and require that they be completed by their subclasses.
+
+This is achieved through the use of the abstract keyword.
+
+An abstract class can still have constructors, but it cannot be instantiated by itself, only its subclasses (that aren't abstract) can.
+
+'''
+import java.util.ArrayList;
+import java.util.Arrays;
+
+//Polygon is declared abstract, it can't be instantiated
+//(i.e. no objects of base type Polygon can be created),
+//because it's not complete.
+public abstract class Polygon {
+
+    ArrayList<Point> points;
+    String shapeName;
+    
+    public Polygon() {
+        this.points = new ArrayList<Point>();
+    }
+        
+    public Polygon(Point... points) {
+        this();
+        this.points.addAll(Arrays.asList(points));
+        this.shapeName = "Polygon";
+    }
+    
+    //The area method now has to be completed by any non-abstract
+    //subclasses.
+    public abstract double area();
+    
+    @Override
+    public boolean equals(Object obj) {
+        if (null == obj) return false;
+        if (!this.getClass().equals(obj.getClass())) return false;
+        for (Point p : this.points) if (!other.points.contains(p)) return false;
+        for (Point p : other.points) if (!this.points.contains(p)) return false;
+        return true;
+    }
+    
+    @Override
+    public String toString() {
+        String output = shapeName + ": {";
+        for (int i = 0; i < points.size() - 1; ++i) output += points.get(i) + ", ";
+        if (points.size() > 0) output += points.get(points.size() - 1);
+        output += "}";
+        return output;
+    }
+}
+'''
 
 # Polymorphism
 
