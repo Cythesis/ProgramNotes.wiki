@@ -33,7 +33,7 @@ This is achieved through the use of the abstract keyword.
 
 An abstract class can still have constructors, but it cannot be instantiated by itself, only its subclasses (that aren't abstract) can.
 
-```
+```java
 import java.util.ArrayList;
 import java.util.Arrays;
 
