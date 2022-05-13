@@ -17,7 +17,9 @@ This super- and sub-class relationship extends to a hierarchy - if A extends B a
 
 ## Access
 Each class in the hierarchy then has access to non-private methods and data from all its superclasses.
+
 The immediate superclass can be accessed with the super keyword
+
 Constructors from the immediate superclass can be called by super(...) in a similar fashion to using this(...) to call other constructors in the same class.
 
 
