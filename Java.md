@@ -11,9 +11,9 @@ The inheritance extends relationship is meant to model an "is-a" relationship: a
 So, we would expect Triangle to extend Polygon
 
 This super- and sub-class relationship extends to a hierarchy - if A extends B and B extends C:
-	A is a subclass of both B and C (and has all the properties of both).
-	B is a subclass of C, but a superclass of A (so it can do all the things C can, but not the extra stuff A can).
-	C is a superclass of B and A (it can't do the new things A and B add).
+* A is a subclass of both B and C (and has all the properties of both).
+* B is a subclass of C, but a superclass of A (so it can do all the things C can, but not the extra stuff A can).
+* C is a superclass of B and A (it can't do the new things A and B add).
 
 
 # Polymorphism
