@@ -1,5 +1,5 @@
 # Inheritance
-In Java, inheritance is achieved by using the `extend` keyword in the child class declaration, and the name of the chosen parent class. Java only allows **one parent**.
+In Java, inheritance is achieved by using the `extends` keyword in the child class declaration, and the name of the chosen parent class. Java only allows **one parent**.
 
 The child class then has all the data and methods of the parent class (however may not be able to access them if they're marked private, but they're still there).
 
