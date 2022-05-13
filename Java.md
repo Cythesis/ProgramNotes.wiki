@@ -79,9 +79,33 @@ public abstract class Polygon {
 }
 ```
 
-# Polymorphism
-
 # Interface
+An interface is akin to an abstract class with no data members.
+
+The `extend` equivalent of interface is `implement`.
+
+Interfaces look a lot like classes, with four main differences:
+* Interface keyword used to declare interface.
+* No data member.
+* No method code.
+* No constructor.
+
+```java
+public interface Polygon {
+    public double area();
+}
+```
+```java
+public interface A extends B {
+    public void methodA();
+}
+
+public interface B {
+    public int methodB();
+}
+```
+
+# Polymorphism
 
 # Abstract Class
 
