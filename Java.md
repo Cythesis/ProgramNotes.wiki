@@ -1,4 +1,17 @@
-# Constructors
+# In/Out
+
+## Input
+```java
+import java.util.Scanner;
+Scanner myObj = new Scanner(System.in);
+String userName = myObj.nextLine();
+```
+
+## Output
+```java
+import java.util.Scanner;
+system.out.println("a = " + a);
+```
 
 
 # Inheritance
